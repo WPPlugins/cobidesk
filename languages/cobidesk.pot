@@ -1,0 +1,206 @@
+# Copyright (C) 2026 Cobidesk
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Cobidesk 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cobidesk\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-29T05:16:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: cobidesk\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: cobidesk.php
+msgid "Cobidesk"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: cobidesk.php
+msgid "https://cobidesk.com"
+msgstr ""
+
+#. Description of the plugin
+#: cobidesk.php
+msgid "Adds Cobidesk live chat and forms to your site and brings WooCommerce orders into your Cobidesk conversations."
+msgstr ""
+
+#: includes/class-cobidesk-client.php:60
+msgid "Could not reach the Cobidesk server."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-cobidesk-client.php:72
+#, php-format
+msgid "Cobidesk returned an error (%d)."
+msgstr ""
+
+#: includes/class-cobidesk-pairing.php:163
+#: includes/class-cobidesk-pairing.php:364
+#: includes/class-cobidesk-settings.php:231
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-cobidesk-pairing.php:215
+#: includes/class-cobidesk-pairing.php:222
+msgid "The connection request could not be verified. Please try again."
+msgstr ""
+
+#: includes/class-cobidesk-pairing.php:240
+msgid "Connected to your Cobidesk account."
+msgstr ""
+
+#: includes/class-cobidesk-pairing.php:286
+msgid "The chat could not be turned on: the connection limit of your Cobidesk plan has been reached."
+msgstr ""
+
+#: includes/class-cobidesk-pairing.php:289
+msgid "This store is already connected to Cobidesk with a REST key. To use order push, first remove that connection in Cobidesk."
+msgstr ""
+
+#: includes/class-cobidesk-pairing.php:368
+msgid "Disconnected from Cobidesk."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:53
+msgid "Settings"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:141
+msgid "This site is not connected to a Cobidesk account yet."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:142
+msgid "Once connected, the Cobidesk chat and your forms are added to the site, and WooCommerce orders appear next to your conversations."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:143
+msgid "Connect to Cobidesk"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:156
+msgid "Chat"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:157
+msgid "On: shown on every page of the site."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:157
+msgid "Chat is available on the Cobidesk Pro plan."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:161
+msgid "Forms are not included in this plan."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:163
+msgid "Your Cobidesk account has no forms yet."
+msgstr ""
+
+#. translators: %d: number of forms.
+#: includes/class-cobidesk-settings.php:166
+#, php-format
+msgid "%d form. Add it to a page with its shortcode:"
+msgid_plural "%d forms. Add them to a page with their shortcodes:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-cobidesk-settings.php:168
+msgid "Forms"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:186
+msgid "WooCommerce is not installed."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:188
+msgid "Orders are sent to Cobidesk."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:188
+msgid "WooCommerce order sync is available on the Cobidesk Pro plan."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:190
+msgid "WooCommerce orders"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:195
+msgid "Refresh connection"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:196
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:197
+msgid "Refreshing the connection brings plan and form changes from your Cobidesk account to this site."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:210
+msgid "Signed-in visitors"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:215
+msgid "My site requires email verification: send the email address as a verified identity"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:217
+msgid "Email trust must also be turned on for this site in the Cobidesk dashboard."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:218
+msgid "If you turn this on, someone who did not verify their email address when signing up could use another person's email address to see that person's orders in the chat."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:220
+msgid "Save"
+msgstr ""
+
+#: includes/class-cobidesk-settings.php:235
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-cobidesk-updater.php:193
+msgid "Update rejected: the package does not come from cobidesk.com."
+msgstr ""
+
+#: includes/class-cobidesk-updater.php:203
+msgid "Update rejected: the package signature could not be downloaded."
+msgstr ""
+
+#: includes/class-cobidesk-updater.php:214
+msgid "Update rejected: the package signature is invalid."
+msgstr ""
+
+#: includes/class-cobidesk-updater.php:218
+#: includes/class-cobidesk-updater.php:242
+msgid "Update rejected: the package is not newer than the installed version."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php
+msgid "Chat is off: no chat widget was chosen when this site was connected. Use \"Refresh connection\" to choose one."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php
+msgid "Chat is off: the connection limit of your Cobidesk plan has been reached."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php
+msgid "Chat is off for this site."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php
+msgid "Order sync is off: this store is already connected to Cobidesk with a REST key."
+msgstr ""
+
+#: includes/class-cobidesk-settings.php
+msgid "WooCommerce order sync is off for this site."
+msgstr ""
